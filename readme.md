@@ -70,9 +70,44 @@ Abdul Samad
 
 ---
 
-# 🚀 Deployment Steps (IMPORTANT)
+## 🚀 Live Demo
 
-## 🌐 Streamlit Cloud (recommended)
+Try the app here:
+https://spam-message-classifier-using-nlp.streamlit.app/
+
+---
+
+## 📌 About the Project
+
+This is a Machine Learning-based Spam Message Classifier built using NLP techniques.
+It uses a trained model and TF-IDF vectorizer to classify messages as **Spam** or **Ham**.
+
+---
+
+## ⚙️ Tech Stack
+
+* Python
+* Scikit-learn
+* NLP (TF-IDF)
+* Streamlit
+
+---
+
+## 📂 Features
+
+* Detects spam messages instantly
+* Simple and interactive UI
+* Real-time predictions
+
+---
+
+## 🧠 Model Files
+
+Make sure these files are included in the repository:
+
+* `model.pkl`
+* `vectorizer.pkl`
+
 
 1. Push repo to GitHub  
 2. Go to: https://streamlit.io/cloud  
